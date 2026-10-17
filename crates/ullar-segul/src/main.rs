@@ -1,6 +1,8 @@
 use clap::{Args, Parser, builder, crate_authors, crate_description, crate_name, crate_version};
+use segul_core::core::sequence::transpose::SequenceTranspose;
+use segul_core::helper::finder::SeqFileFinder;
+use segul_core::helper::types::{DataType, InputFmt, OutputFmt};
 use std::path::Path;
-use ullar_segul::sequence::transpose::TransposeSequence;
 
 fn main() {
     ullar_logger::init_logger(Path::new("ullar_segul.log")).expect("Failed to initialize logger");
@@ -44,8 +46,10 @@ struct TransposeArgs {
 }
 
 fn run_transpose(args: TransposeArgs) -> Result<(), Box<dyn std::error::Error>> {
-    let mut transposer = TransposeSequence::new(&args.dir, &args.input_fmt);
-    transposer.output_dir(&args.output);
-    transposer.transpose()?;
+    let input_fmt = args.input_fmt.parse::<InputFmt>()?;
+    let files = SeqFileFinder::new(Path::new(&args.dir)).find(&input_fmt);
+    let output_dir = Path::new(&args.output);
+    SequenceTranspose::new(&input_fmt, &DataType::Dna, output_dir, &OutputFmt::Fasta)
+        .transpose(&files);
     Ok(())
 }
