@@ -1,22 +1,24 @@
 # ULLAR <img src="https://raw.githubusercontent.com/hhandika/ullar/main/assets/icons/ullar-dark.png" alt="ullar logo" align="right" width="150"/>
 
+_ULtrafast, scaLable, Accessible, and Reproducible pipeline for phylogenomics_
+
 ![ci](https://github.com/hhandika/ullar/workflows/tests/badge.svg)
 ![GitHub top language](https://img.shields.io/github/languages/top/hhandika/ullar)
 ![GitHub last commit](https://img.shields.io/github/last-commit/hhandika/ullar?color=yellow)
 
-ULLAR is a lightweight, efficient, and scalable pipeline developed to minimize learning curve and required bioinformatic knowledge for phylogenomic and population genetic data analyses. We defined efficiency as efficient in both using computational resources and user time.
+ULLAR is a lightweight, efficient, and scalable pipeline designed to minimize the learning curve and required bioinformatics knowledge for phylogenomic and population genetic data analysis. We defined efficiency as efficiency in both computational resources and user time.
 
-For starter, ULLAR is a single executable. This approach avoids potential runtime dependency conflicts with the genomic applications it relies on. We eliminate the need to prepare configuration files and scripts. The app also automatically infers optimal resource allocation based on the data and available resources, but provides flexibility for users to override the default settings. See the [Motivation](#motivation) section for more details of our design goals.
+For starters, ULLAR is a single executable. This approach avoids potential runtime dependency conflicts with the genomic applications it relies on. We eliminate the need to prepare configuration files and scripts. The app also automatically infers optimal resource allocation based on the data and available resources, but users can override the default settings. See the [Motivation](#motivation) section for more details of our design goals.
 
 In addition to Linux and macOS, the most commonly supported operating systems for bioinformatics, ULLAR runs natively on Windows whenever possible.
 
 ## Name Origin
 
-ULLAR stands for an Ultrafast, scaLable, Accessible, and Reproducible pipeline for phylogenomics. The name "ULLAR" (pronounced _oo-lar_) is inspired by the Indonesian/Malay word for snake: _ular_.
+The name "ULLAR" (pronounced _oo-lar_) is inspired by the Indonesian/Malay word for snake: _ular_.
 
 ## Motivation
 
-ULLAR is initially developed to support teaching phylogenomics in two-day workshops. As the development progressed, our goals and motivations expanded: how can we design a simple-to-use pipeline that is also efficient and scalable? We identified several issues in existing pipelines that we aim to address:
+ULLAR was initially developed to support teaching phylogenomics in two-day workshops. As the development progressed, our goals and motivations expanded: how can we design a simple-to-use pipeline that is also efficient and scalable? We identified several issues in existing pipelines that we aim to address:
 
 1. Inefficient and difficult to debug due to additional layers of abstraction and runtime dependencies, such as [SnakeMake](https://snakemake.readthedocs.io/en/stable/)/[NextFlow](https://www.nextflow.io/), Python/Java runtime, and dozens of additional runtime dependencies.
 2. Requires users to prepare config files, which can be tedious for those with limited Shell-scripting experience and can lead to error-prone manual editing.
