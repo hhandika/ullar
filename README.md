@@ -5,7 +5,7 @@
 
 _ULtrafast, scaLable, Accessible, and Reproducible pipeline for phylogenomics_
 
-ULLAR is a lightweight, efficient, and scalable pipeline designed to minimize the learning curve and required bioinformatics knowledge for phylogenomic and population genetic data analysis. We defined efficiency as efficiency in both computational resources and user time.
+ULLAR is a lightweight phylogenomic pipeline designed to minimize the learning curve and required bioinformatics knowledge for phylogenomic and population genetic data analysis. We defined efficiency as efficiency in both computational resources and user time.
 
 For starters, ULLAR is a single executable. This approach avoids potential runtime dependency conflicts with the genomic applications it relies on. We eliminate the need to prepare configuration files and scripts. The app also automatically infers optimal resource allocation based on the data and available resources, but users can override the default settings. See the [Motivation](#motivation) section for more details of our design goals.
 
