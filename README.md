@@ -1,10 +1,9 @@
 # ULLAR <img src="https://raw.githubusercontent.com/hhandika/ullar/main/assets/icons/ullar-dark.png" alt="ullar logo" align="right" width="150"/>
-
-_ULtrafast, scaLable, Accessible, and Reproducible pipeline for phylogenomics_
-
 ![ci](https://github.com/hhandika/ullar/workflows/tests/badge.svg)
 ![GitHub top language](https://img.shields.io/github/languages/top/hhandika/ullar)
 ![GitHub last commit](https://img.shields.io/github/last-commit/hhandika/ullar?color=yellow)
+
+_ULtrafast, scaLable, Accessible, and Reproducible pipeline for phylogenomics_
 
 ULLAR is a lightweight, efficient, and scalable pipeline designed to minimize the learning curve and required bioinformatics knowledge for phylogenomic and population genetic data analysis. We defined efficiency as efficiency in both computational resources and user time.
 
